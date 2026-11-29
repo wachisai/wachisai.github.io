@@ -75,6 +75,8 @@
   .pubs { border-top: 1px solid var(--rule); }
   .pub { padding: 16px 0; border-bottom: 1px solid var(--rule); font-size: 16px; }
   .pub span { display: block; font-size: 13px; color: var(--faint); margin-top: 2px; }
+  .pub a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+  .pub a:hover { text-decoration-color: currentColor; }
 
   footer { margin-top: 76px; padding: 40px 0 72px; border-top: 1px solid var(--rule); }
   .contact { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 16px; margin-bottom: 16px; }
@@ -186,7 +188,7 @@
 
   <section id="build">
     <h2>What I build</h2>
-    <p class="sec-lede">Example systems I built myself, running on synthetic data, with the code open and the running costs stated.</p>
+    <p class="sec-lede">Example systems I built myself, running on synthetic data, with the code open, the methods cited and, where it matters, the running costs stated.</p>
     <p class="sec-note">All three repositories are personal work, built outside client engagements. They carry no client data and no protected health information.</p>
 
     <div class="entry">
@@ -287,11 +289,11 @@
     <h2>Selected publications</h2>
     <p class="sec-lede">Costing, scale-up and campaign delivery, mostly where the question was whether something would work at national scale.</p>
     <div class="pubs">
-      <div class="pub">Examining the unit costs of COVID-19 vaccine delivery in Kenya<span>BMC Health Services Research</span></div>
-      <div class="pub">Africa's digital health revolution: the digital fit-viability model to move from innovation to scaled implementation<span>Journal of Medical Internet Research</span></div>
-      <div class="pub">Micro-planning in a wide age range measles rubella campaign using a mobile phone app, a case of Kenya<span>Pan African Medical Journal</span></div>
-      <div class="pub">Succeeding in new vaccine introduction: lessons learned from the introduction in Cameroon, Kenya and Nigeria</div>
-      <div class="pub">Treatment failure among Kenyan children with severe pneumonia, a cohort study<span>Pediatric Infectious Disease Journal</span></div>
+      <div class="pub"><a href="https://doi.org/10.2196/63495">Africa's digital health revolution: the digital fit-viability model to move from innovation to scaled implementation</a><span>Journal of Medical Internet Research, 2026</span></div>
+      <div class="pub"><a href="https://doi.org/10.1186/s12913-022-07864-z">Examining the unit costs of COVID-19 vaccine delivery in Kenya</a><span>BMC Health Services Research, 2022</span></div>
+      <div class="pub"><a href="https://doi.org/10.11604/pamj.supp.2017.27.3.11939">Micro-planning in a wide age range measles rubella campaign using a mobile phone app, a case of Kenya</a><span>Pan African Medical Journal, 2017</span></div>
+      <div class="pub"><a href="https://doi.org/10.1093/infdis/jiw544">Succeeding in new vaccine introduction: lessons learned from the introduction of inactivated poliovirus vaccine in Cameroon, Kenya and Nigeria</a><span>Journal of Infectious Diseases, 2017</span></div>
+      <div class="pub"><a href="https://doi.org/10.1097/INF.0b013e3182638012">Treatment failure among Kenyan children with severe pneumonia, a cohort study</a><span>Pediatric Infectious Disease Journal, 2012</span></div>
     </div>
   </section>
 
