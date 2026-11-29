@@ -187,7 +187,20 @@
   <section id="build">
     <h2>What I build</h2>
     <p class="sec-lede">Example systems I built myself, running on synthetic data, with the code open and the running costs stated.</p>
-    <p class="sec-note">Both repositories are personal work, built outside client engagements. They carry no client data and no protected health information.</p>
+    <p class="sec-note">All three repositories are personal work, built outside client engagements. They carry no client data and no protected health information.</p>
+
+    <div class="entry">
+      <div class="entry-meta">
+        <span class="who">Personal build</span>
+        Python, pandas, Streamlit, WHO Data Quality Review methods, robust outlier statistics
+      </div>
+      <div>
+        <h3>Health data quality toolkit</h3>
+        <p>Everyone who uses routine facility data knows it is imperfect, and "imperfect" is not something a district team can act on. They need to know which facilities, which months and which indicators, and whether a given problem changes the figure they are about to present. The WHO Data Quality Review sets out how to find out, but it is usually run once a year, in a spreadsheet, by a consultant.</p>
+        <p>This toolkit runs that desk review on any DHIS2-style export: reporting completeness and timeliness, outliers, change over time and related indicators that have drifted apart. Each finding comes with what to do about it. Values that cannot be right are excluded; values that are only unusual are flagged and left alone. <span class="figure">It finds all 62 errors planted in its test data</span>, and the tests check just as hard that clean data does not set off a flood of false alarms.</p>
+        <p class="repo-link"><a href="https://github.com/wachisai/health-data-quality-toolkit">github.com/wachisai/health-data-quality-toolkit</a></p>
+      </div>
+    </div>
 
     <div class="entry">
       <div class="entry-meta">
